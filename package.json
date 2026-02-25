@@ -1,0 +1,20 @@
+{
+  "name": "backend-24-02-chaiaurcode",
+  "version": "1.0.0",
+  "description": "for learning backend 24 02 2026 chai aur code video",
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "license": "ISC",
+  "author": "asif shaikh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
